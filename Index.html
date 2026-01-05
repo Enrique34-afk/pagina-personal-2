@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Nombre - CV Profesional</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      background: white;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .header {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    .header p {
+      margin: 10px 0 0;
+      font-size: 1.2em;
+    }
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .left-column {
+      flex: 1 1 300px;
+      background: #f8f9fa;
+      padding: 40px 30px;
+    }
+    .right-column {
+      flex: 2 1 500px;
+      padding: 40px 30px;
+    }
+    h2 {
+      color: #0077b6;
+      border-bottom: 2px solid #0077b6;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+    .job {
+      margin-bottom: 30px;
+    }
+    .job h3 {
+      margin: 0;
+      color: #0077b6;
+    }
+    .job p {
+      margin: 5px 0;
+      font-style: italic;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill {
+      background: #0077b6;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-size: 0.9em;
+    }
+    .contact a {
+      color: #0077b6;
+      text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+      }
+      .header {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://via.placeholder.com/150" alt="Tu foto" class="profile-img">
+      <h1>Tu Nombre Completo</h1>
+      <p>Desarrollador Web / Ingeniero de Software / [Tu profesión]</p>
+    </div>
+    
+    <div class="content">
+      <div class="left-column">
+        <h2>Perfil Profesional</h2>
+        <p>Soy un profesional apasionado por la tecnología con más de X años de experiencia en el desarrollo de aplicaciones web y móviles. Me especializo en [tus tecnologías favoritas, ej: React, Node.js, Python].</p>
+        
+        <h2>Contacto</h2>
+        <ul class="contact">
+          <li>Email: tuemail@ejemplo.com</li>
+          <li>Teléfono: +XX XXX XXX XXX</li>
+          <li>LinkedIn: <a href="https://linkedin.com/in/tuusuario">linkedin.com/in/tuusuario</a></li>
+          <li>GitHub: <a href="https://github.com/tuusuario">github.com/tuusuario</a></li>
+          <li>Web: <a href="https://tuportfolio.com">tuportfolio.com</a></li>
+        </ul>
+        
+        <h2>Habilidades</h2>
+        <div class="skills">
+          <span class="skill">HTML5 & CSS3</span>
+          <span class="skill">JavaScript / React</span>
+          <span class="skill">Node.js / Express</span>
+          <span class="skill">Python / Django</span>
+          <span class="skill">Git & GitHub</span>
+          <span class="skill">Responsive Design</span>
+          <span class="skill">SQL / MongoDB</span>
+        </div>
+        
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Español - Nativo</li>
+          <li>Inglés - Avanzado (C1)</li>
+        </ul>
+      </div>
+      
+      <div class="right-column">
+        <h2>Experiencia Profesional</h2>
+        <div class="job">
+          <h3>Desarrollador Full-Stack - Empresa XYZ</h3>
+          <p>Enero 2022 - Actualidad | Ciudad</p>
+          <ul>
+            <li>Desarrollo de aplicaciones web escalables con React y Node.js.</li>
+            <li>Optimización de rendimiento y migración a microservicios.</li>
+            <li>Colaboración en equipo ágil con Scrum.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Desarrollador Front-End - Empresa ABC</h3>
+          <p>Junio 2019 - Diciembre 2021 | Ciudad</p>
+          <ul>
+            <li>Creación de interfaces responsive con Bootstrap y Tailwind CSS.</li>
+            <li>Integración de APIs RESTful.</li>
+            <li>Mantenimiento de sitios web para clientes.</li>
+          </ul>
+        </div>
+        
+        <h2>Educación</h2>
+        <div class="job">
+          <h3>Ingeniería en Sistemas / Informática - Universidad Ejemplo</h3>
+          <p>2015 - 2019 | Ciudad</p>
+        </div>
+        
+        <h2>Proyectos Destacados</h2>
+        <ul>
+          <li><strong>Proyecto 1:</strong> Descripción breve y enlace <a href="#">Ver proyecto</a></li>
+          <li><strong>Proyecto 2:</strong> Descripción breve y enlace <a href="#">Ver proyecto</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
